@@ -1,0 +1,8 @@
+*.tex
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.bk
+*~

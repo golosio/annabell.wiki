@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper,oneside,titlepage]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[xetex]{graphicx}
+\usepackage[space]{grffile}
+%\usepackage[utf8x]{inputenc}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+%\newfontfamily\greekfont[Script=Greek]{Linux Libertine O}
+
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{\usepackage{microtype}}{}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{{#1}}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{{#1}}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{{#1}}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{{#1}}}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{{#1}}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{{#1}}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{{#1}}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{{#1}}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{{#1}}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{{#1}}}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{{#1}}}
+\newcommand{\RegionMarkerTok}[1]{{#1}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{{#1}}}}
+\newcommand{\NormalTok}[1]{{#1}}
+
+\usepackage[unicode=true]{hyperref}
+\hypersetup{breaklinks=true,
+            bookmarks=true,
+            pdfauthor={},
+            pdftitle={},
+            colorlinks=true,
+            citecolor=blue,
+            urlcolor=blue,
+            linkcolor=black,
+            pdfborder={0 0 0}}
+\urlstyle{same}  % don't use monospace font for urls
+
+
+\setlength{\parindent}{0cm}
+
+%\setromanfont{TeX Gyre Pagella}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{center}
+\vspace{3.0cm}
+\Huge{\bfseries{The ANNABELL system\\}}
+\vspace{0.5cm}
+\Large{Version 2.0.9\\}
+\vspace{0.5cm}
+\huge{MANUAL\\}
+\vspace{2.0cm}
+\textsc{\large{Bruno Golosio$^a$, Angelo Cangelosi$^b$, Olesya Gamotina$^a$,
+    Giovanni Luca Masala$^a$\\}}
+\vspace{1.0cm}
+\textsc{\large{$^a$POLCOMING Department, Section of Engineering and Information Technologies,\\}}
+\textsc{\large{University of Sassari, Italy\\}}
+\vspace{0.2cm}
+\textsc{\large{$^b$Centre for Robotics and Neural Systems, School of Computing and Mathematics,\\}}
+\textsc{\large{University of Plymouth, United Kingdom\\}}
+\vspace{3.0cm}
+\end{center}
+\textsc{\bfseries{Copyright \& Disclaimer\\}}
+\textsc{
+© 2015 Bruno Golosio. This document is part of the ANNABELL software package. ANNABELL is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details. You should have received a copy of the GNU General Public License along with this program. If not, see <http://www.gnu.org/licenses/>.
+}
+\vfill
+\begin{center}
+{\large \today}
+\end{center}
+\end{titlepage}
+
+
+\tableofcontents
+\newpage
+
+\section{Introduction}\label{Introduction}
+\input{Home}
+\section{Installation instructions}\label{Installation-instructions}
+\input{Installation-instructions}
+\section{User guide}\label{User-guide}
+\input{User-guide}
+%\section{Examples}\label{Examples}
+%\input{Examples}
+%\section{References and additional resources}\label{References-and-additional-resources}
+%\input{References-and-additional-resources}
+
+\end{document}

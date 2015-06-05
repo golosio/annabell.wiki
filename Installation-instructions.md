@@ -74,5 +74,5 @@ Try running ANNABELL:
 
 ## Platforms known to compile and run ANNABELL
   Linux (32-bit/64-bit)
-In principle, it should be possible to compile and run ANNABELL in any platform that supports an ANSI-C compiler and OpenMP version >=3.0.
+In principle, it should be possible to compile and run ANNABELL in any platform that supports a C++ compiler and OpenMP version >=3.0.
 

@@ -22,12 +22,12 @@ For instance, in Linux, Unix and Unix-like systems you can extract the source us
 
 > `tar -xvzf annabell-x.x.x.tgz`
 
-where x.x.x refers to the version of the program that you are installing. This will create a new directory annabell-x.x.x under the current directory containing the source code for the distribution.
+where x.x.x refers to the version of the program that you are installing. This will create a new directory `annabell` under the current directory containing the source code for the distribution.
 
 ## Building and installing the program
 There are two main methods of installing ANNABELL from source: system wide installation and personal installation. The former requires root privileges on most systems. Both ways are described below.
 System wide installation
-After unpacking the distribution, go to the directory \"annabell-x.x.x\" (where x.x.x refers to the version of the program that you are installing) and type the command:
+After unpacking the distribution, go to the directory `annabell` and type the command:
 
 > `./configure`
 
@@ -40,13 +40,13 @@ The installation can be performed with the command
 > `make install`
 
 The default installation directory prefix is /usr/local.
-The installation directory can be changed with the --prefix option to configure. Consult the \"Personal installation\" section below for instructions on installing the library in another location or changing other default compilation options.
+The installation directory can be changed with the --prefix option to configure. Consult the Sect. _Personal installation_ below for instructions on installing the library in another location or changing other default compilation options.
 Try running ANNABELL:
 
 > `annabell`
 
 ## Personal installation
-After unpacking the distribution, go to the directory \"annabell-x.x.x\" (where x.x.x refers to the version of the program that you are installing) and type the command:
+After unpacking the distribution, go to the directory `annabell` and type the command:
 
 > `./configure --prefix=DIRNAME`
 

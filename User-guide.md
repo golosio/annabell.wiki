@@ -22,14 +22,22 @@ It can be useful to start working with simple examples, as the ones described in
 ## The interface
 The human-agent communication is achieved through an user interface between the human interlocutor and the system. The interface converts words into input patterns and submits them one by one to the system, extracts output patterns and convert them to words. It also sends reward signals to the system when prompted by the human. The interface includes a monitor tool that can be used to display the content of the SSMs that compose the system.
 The following conventions should be used when typing phrases and/or commands through the interface:
-use lowercase letters, with no punctuations, no special characters; uppercase should be used only for the first character of a proper noun; a sentence should NOT start with a capital letter (unless it starts with a proper noun);
-by convention, questions should START with a question mark, as: \"? how old are you\";
-words with suffix must be splitted in the form: base -suffix; e.g. animals → animal -s, writing → write -ing, etc.
-note that the article \"an\" is automatically translated to \"a\" by the interface.
-a phrase is defined as a set of tokens (words) that ends with a carriage return (newline) excluding commands; 
-generally a phrase is a short sentence or a clause; the limit is 10 tokens;
-a long sentence should be split in more phrases; the division is arbitrary, however keep in mind that the system learns from the way of splitting that you use;
-The following is a list of the main commands that can be executed through the interface. The complete list is reported in the Sect. \"[Interface Commands](#interface-commands)\". All commands start with a dot. Many commands have an abbreviated form, which is indicated besides the extended form between parenthesis.
+
+* use lowercase letters, with no punctuations, no special characters; uppercase should be used only for the first character of a proper noun; a sentence should NOT start with a capital letter (unless it starts with a proper noun);
+
+* by convention, questions should START with a question mark, as: _? how old are you_;
+
+* words with suffix must be splitted in the form: base -suffix; e.g. animals → animal -s, writing → write -ing, etc.
+
+* note that the article _an_ is automatically translated to _a_ by the interface;
+
+* a phrase is defined as a set of tokens (words) that ends with a carriage return (newline) excluding commands; 
+
+* generally a phrase is a short sentence or a clause; the limit is 10 tokens;
+
+* a long sentence should be split in more phrases; the division is arbitrary, however keep in mind that the system learns from the way of splitting that you use;
+
+The following is a list of the main commands that can be executed through the interface. The complete list is reported in the Sect. [_Interface Commands_](#interface-commands). All commands start with a dot. Many commands have an abbreviated form, which is indicated besides the extended form between parenthesis.
 
 >   `.phrase(.ph) phrase`
 Suggests a phrase to be retrieved by the association process.
@@ -105,7 +113,7 @@ for the first example, and
 
 >   `.f example2.txt`
 
-for the second example. Note that the training procedure for both examples can be simplified using macro commands. The use of macro commands will be described in the Sect. \"[Simplification of the training procedure](#simplification-of-the-training-procedure)\".
+for the second example. Note that the training procedure for both examples can be simplified using macro commands. The use of macro commands will be described in the Sect. [_Simplification of the training procedure_](#simplification-of-the-training-procedure).
 
 ### First example: categorization.
 This example uses the animal classification to show the categorization ability of the system. A first very simple test can be made by launching the program and typing phrases as:
@@ -171,7 +179,7 @@ For instance, if the teacher types the command:
 
 >   `.wg mammal`
 
-the system starts an exploration phase, which terminates when the target word group \"mammal\" is extracted from the working phrase buffer. Therefore, the command:
+the system starts an exploration phase, which terminates when the target word group _mammal_ is extracted from the working phrase buffer. Therefore, the command:
 
 >   `.ph the dog is a mammal`
 
@@ -179,7 +187,7 @@ starts another exploration phase that is terminated when the working phrase, whi
 
 >	`.wg dog`
 
- The system will start a new exploration phase, which terminates when the target word group \"dog\" is extracted from the working phrase buffer. The word group corresponds to a good output, so the teacher can reward the system using the command
+ The system will start a new exploration phase, which terminates when the target word group _dog_ is extracted from the working phrase buffer. The word group corresponds to a good output, so the teacher can reward the system using the command
 
 >	`.rw`
 
@@ -233,7 +241,7 @@ Now the teacher can ask the question
 
 >	`? what is Max do -ing`
 
-starting with a question mark, without other punctuations, and following the rule discussed previously for words with suffixes. Then he can suggest target word groups and target phrases that lead to the correct answer. Since he would like that the system uses the personal pronouns, the first part of the output should be the word \"he\", which can be obtained through the following word-group extractions and associations:
+starting with a question mark, without other punctuations, and following the rule discussed previously for words with suffixes. Then he can suggest target word groups and target phrases that lead to the correct answer. Since he would like that the system uses the personal pronouns, the first part of the output should be the word _he_, which can be obtained through the following word-group extractions and associations:
 
 >	`.wg Max`
 >	`.ph Max is a male name`
@@ -391,10 +399,15 @@ or
 where command is one of the following commands:
 
 > `.ph`	suggests a phrase to be retrieved by the association process;
+
 > `.wg`	suggests a word group to be extracted from the working phrase;
+
 > `.pg`	insert the working phrase and the current word group in the top of the goal stack;
+
 > `.po`	sends the word group to output and produces a partial reward for the past state-action sequence;
+
 > `.o`	sends the word group to output and produces a (conclusive) reward for the past state-action sequence;
+
 `cue` is a word group that must be extracted from the current working phrase and used as a cue,  phrase is the phrase that must be retrieved from the long-term memory using cue, and word group is an optional group of words extracted from phrase.
 If phrase is omitted, the standard form of a phrase:
 
@@ -404,9 +417,9 @@ is retrieved from the long term memory. This form can be used to perform simple 
 
 >  `you , I`
 
-An optional secondary cue can be used after the main one using the \"&\" symbol.
-An asterisk (*) next to the commands \".wg\", \".po\" and \".o\" (which thus become \".wg*\", \".po*\" or \".o*\") indicates that the working phrase stored by the system before the beginning of the macro should be retrieved at the end of the macro itself. 
-For instance, the training procedure of the example described in the Sect. \"[First example: categorization](#first-example-categorization)\" can be simplified by using, after the training question-like imperative sentence:
+An optional secondary cue can be used after the main one using the `&` symbol.
+An asterisk (*) next to the commands `.wg`, `.po` and `.o` (which thus become `.wg*`, `.po*` or `.o*`) indicates that the working phrase stored by the system before the beginning of the macro should be retrieved at the end of the macro itself. 
+For instance, the training procedure of the example described in the Sect. [_First example: categorization_](#first-example-categorization) can be simplified by using, after the training question-like imperative sentence:
 
 >   `tell me a mammal`
 
@@ -414,7 +427,7 @@ the following macro:
 
 >   `.o /mammal/the dog is a mammal/dog/`
 
-Similarly, the training procedure of the example described in Sect. \"[Second example: verbs and personal pronouns](#second-example-verbs-and-personal-pronouns)\" can be simplified by using, after the training question
+Similarly, the training procedure of the example described in Sect. [_Second example: verbs and personal pronouns_](#second-example-verbs-and-personal-pronouns) can be simplified by using, after the training question
 
 >	`? what is Max doing`
 

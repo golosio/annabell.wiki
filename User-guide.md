@@ -17,7 +17,7 @@
 
 ## Getting started
 The present tutorial is complementary to the general description of the system and to the description of the database, which are provided in the Supplemental Material document. You should read that document before reading this tutorial.
-It can be useful to start working with simple examples, as the ones described in  the Sect. \"[Simple examples](#simple-examples)\". First, run the example as it is and display the results of the simulation. Then you can try to modify the example.
+It can be useful to start working with simple examples, as the ones described in  the Sect. [_Simple examples_](#simple-examples). First, run the example as it is and display the results of the simulation. Then you can try to modify the example.
 
 ## The interface
 The human-agent communication is achieved through an user interface between the human interlocutor and the system. The interface converts words into input patterns and submits them one by one to the system, extracts output patterns and convert them to words. It also sends reward signals to the system when prompted by the human. The interface includes a monitor tool that can be used to display the content of the SSMs that compose the system.

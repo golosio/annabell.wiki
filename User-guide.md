@@ -2,7 +2,7 @@
 * **[The interface](#the-interface)**
 * **[The monitor](#the-monitor)**
 * **[Simple examples](#simple-examples)**
-       * **[First example: categorization](#categorization)**
+       * **[First example: categorization](#first-example-categorization)**
        * **[Second example: verbs and personal pronouns](#verbs-and-personal-pronouns)**
 * **[Interface Commands](#interface-commands)**
 * **[Simplification of the training procedure](#simplification-of-the-training-procedure)**

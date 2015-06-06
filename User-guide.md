@@ -406,7 +406,7 @@ is retrieved from the long term memory. This form can be used to perform simple 
 
 An optional secondary cue can be used after the main one using the \"&\" symbol.
 An asterisk (*) next to the commands \".wg\", \".po\" and \".o\" (which thus become \".wg*\", \".po*\" or \".o*\") indicates that the working phrase stored by the system before the beginning of the macro should be retrieved at the end of the macro itself. 
-For instance, the training procedure of the example described in the Sect. \"[First example: categorization](##first-example-categorization)\" can be simplified by using, after the training question-like imperative sentence:
+For instance, the training procedure of the example described in the Sect. \"[First example: categorization](#first-example-categorization)\" can be simplified by using, after the training question-like imperative sentence:
 
 >   `tell me a mammal`
 

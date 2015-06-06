@@ -1,5 +1,5 @@
-SOURCES = Home.md Installation-instructions.md User-guide.md
-OBJECTS = Home.tex Installation-instructions.tex User-guide.tex
+SOURCES = Home.md Installation-instructions.md User-guide.md References.md
+OBJECTS = Home.tex Installation-instructions.tex User-guide.tex References.tex
 
 #OPTIONS = --no-pdf
 

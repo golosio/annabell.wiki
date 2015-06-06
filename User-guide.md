@@ -17,7 +17,7 @@
 
 ## Getting started
 The present tutorial is complementary to the general description of the system and to the description of the database, which are provided in the Supplemental Material document. You should read that document before reading this tutorial.
-It can be useful to start working with simple examples, as the ones described in  Sect. 6. First, run the example as it is and display the results of the simulation. Then you can try to modify the example.
+It can be useful to start working with simple examples, as the ones described in  the Sect. \"[Simple examples](#simple-examples)\". First, run the example as it is and display the results of the simulation. Then you can try to modify the example.
 
 ## The interface
 The human-agent communication is achieved through an user interface between the human interlocutor and the system. The interface converts words into input patterns and submits them one by one to the system, extracts output patterns and convert them to words. It also sends reward signals to the system when prompted by the human. The interface includes a monitor tool that can be used to display the content of the SSMs that compose the system.
@@ -29,7 +29,7 @@ note that the article \"an\" is automatically translated to \"a\" by the interfa
 a phrase is defined as a set of tokens (words) that ends with a carriage return (newline) excluding commands; 
 generally a phrase is a short sentence or a clause; the limit is 10 tokens;
 a long sentence should be split in more phrases; the division is arbitrary, however keep in mind that the system learns from the way of splitting that you use;
-The following is a list of the main commands that can be executed through the interface. The complete list is reported in Sect. 7. All commands start with a dot. Many commands have an abbreviated form, which is indicated besides the extended form between parenthesis.
+The following is a list of the main commands that can be executed through the interface. The complete list is reported in the Sect. \"[Interface Commands](#interface-commands)\". All commands start with a dot. Many commands have an abbreviated form, which is indicated besides the extended form between parenthesis.
 
 >   `.phrase(.ph) phrase`
 Suggests a phrase to be retrieved by the association process.
@@ -105,7 +105,7 @@ for the first example, and
 
 >   `.f example2.txt`
 
-for the second example. Note that the training procedure for both examples can be simplified using macro commands. The use of macro commands will be described in Sect. 8.
+for the second example. Note that the training procedure for both examples can be simplified using macro commands. The use of macro commands will be described in the Sect. \"[Simplification of the training procedure](#simplification-of-the-training-procedure)\".
 
 ### First example: categorization.
 This example uses the animal classification to show the categorization ability of the system. A first very simple test can be made by launching the program and typing phrases as:
@@ -406,7 +406,7 @@ is retrieved from the long term memory. This form can be used to perform simple 
 
 An optional secondary cue can be used after the main one using the \"&\" symbol.
 An asterisk (*) next to the commands \".wg\", \".po\" and \".o\" (which thus become \".wg*\", \".po*\" or \".o*\") indicates that the working phrase stored by the system before the beginning of the macro should be retrieved at the end of the macro itself. 
-For instance, the training procedure of the example described in Sect. 6.1 can be simplified by using, after the training question-like imperative sentence:
+For instance, the training procedure of the example described in the Sect. \"[categorization](#categorization)\" can be simplified by using, after the training question-like imperative sentence:
 
 >   `tell me a mammal`
 

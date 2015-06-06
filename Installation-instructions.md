@@ -40,7 +40,7 @@ The installation can be performed with the command
 > `make install`
 
 The default installation directory prefix is /usr/local.
-The installation directory can be changed with the --prefix option to configure. Consult the \"Further information\" section below for instructions on installing the library in another location or changing other default compilation options.
+The installation directory can be changed with the --prefix option to configure. Consult the \"Personal installation\" section below for instructions on installing the library in another location or changing other default compilation options.
 Try running ANNABELL:
 
 > `annabell`

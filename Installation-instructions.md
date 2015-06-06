@@ -1,6 +1,7 @@
 ﻿
 * **[Installation](#installation)**
   * **[Requirements](#requirements)**
+  * **[Downloading the source code](#downloading-the-source-code)**
   * **[Extracting the source](#extracting-the-source)**
   * **[Building and installing the program](#building-and-installing-the-program)**
   * **[Personal installation](#personal-installation)**

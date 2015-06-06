@@ -3,7 +3,7 @@
 * **[The monitor](#the-monitor)**
 * **[Simple examples](#simple-examples)**
        * **[First example: categorization](#first-example-categorization)**
-       * **[Second example: verbs and personal pronouns](#verbs-and-personal-pronouns)**
+       * **[Second example: verbs and personal pronouns](#second-example-verbs-and-personal-pronouns)**
 * **[Interface Commands](#interface-commands)**
 * **[Simplification of the training procedure](#simplification-of-the-training-procedure)**
 * **[The database and the files used for training/validation](#the-database-and-the-files-used-for-training-validation)**
@@ -406,7 +406,7 @@ is retrieved from the long term memory. This form can be used to perform simple 
 
 An optional secondary cue can be used after the main one using the \"&\" symbol.
 An asterisk (*) next to the commands \".wg\", \".po\" and \".o\" (which thus become \".wg*\", \".po*\" or \".o*\") indicates that the working phrase stored by the system before the beginning of the macro should be retrieved at the end of the macro itself. 
-For instance, the training procedure of the example described in the Sect. \"[categorization](#categorization)\" can be simplified by using, after the training question-like imperative sentence:
+For instance, the training procedure of the example described in the Sect. \"[First example: categorization](##first-example-categorization)\" can be simplified by using, after the training question-like imperative sentence:
 
 >   `tell me a mammal`
 
@@ -414,7 +414,7 @@ the following macro:
 
 >   `.o /mammal/the dog is a mammal/dog/`
 
-Similarly, the training procedure of the example described in Sect. 6.2 can be simplified by using, after the training question
+Similarly, the training procedure of the example described in Sect. \"[Second example: verbs and personal pronouns](#second-example-verbs-and-personal-pronouns)\" can be simplified by using, after the training question
 
 >	`? what is Max doing`
 

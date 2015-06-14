@@ -5,8 +5,10 @@ As is true for all non-trivial software, ANNABELL is not free of bugs. We try an
 ANNABELL is released under the terms of the [GPLv3](http://www.gnu.org/copyleft/gpl.
 html).
 
+**[Download]((http://www.neuralsystems.net/annabell/files)**
+
 ## Table of contents
 
-* **[Download and Installation instructions](wiki/Installation-instructions)**
+* **[Installation instructions](wiki/Installation-instructions)**
 * **[User guide](wiki/User-guide)**
 * **[References](wiki/References)**

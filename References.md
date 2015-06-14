@@ -1,7 +1,7 @@
 
-1. B. Golosio, A. Cangelosi, O. Gamotina and G.L. Masala, A cognitive neural architecture able to learn and communicate through natural language, 2015 (Preprint)
+1. B. Golosio, A. Cangelosi, O. Gamotina and G.L. Masala, A cognitive neural architecture able to learn and communicate through natural language, 2015  **[Preprint](http://arxiv.org/abs/1506.03229)**
 
-2. B. Golosio, A. Cangelosi, O. Gamotina and G.L. Masala, The ANNABELL system architecture, 2015 (technical note)
+2. B. Golosio, A. Cangelosi, O. Gamotina and G.L. Masala, The ANNABELL system architecture, 2015 **[technical note](http://www.neuralsystems.net/annabell/files)**
 
 3. A.D. Baddeley and G. Hitch, Working memory. In G.H. Bower (Ed.), The psychology of learning and motivation: Advances in research and theory (Vol. 8, pp. 47–89). New York: Academic Press (1974)
 
